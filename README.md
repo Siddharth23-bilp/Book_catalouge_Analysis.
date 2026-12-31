@@ -34,10 +34,18 @@ The dataset contains 1,000 books with:
 - Most common rating: 1 star
 - Most common availability: In stock
 
-## Visualizations
-- Price Distribution
-- Rating Distribution
-- Average Book Price by Rating
+
+## Data Visualizations
+
+### 1. Distribution of Book Prices
+![Price Distribution](price_distribution.png)
+
+### 2. Distribution of Book Ratings
+![Rating Distribution](rating_distribution.png)
+
+### 3. Average Book Price by Rating
+![Average Price by Rating](average_price_by_rating.png)
+
 
 ## How to Run
 1. Download the notebook.
